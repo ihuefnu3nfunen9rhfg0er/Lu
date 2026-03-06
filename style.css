@@ -1,0 +1,232 @@
+body{
+margin:0;
+font-family:'Segoe UI', sans-serif;
+text-align:center;
+
+/* fondo romantico */
+
+background:
+linear-gradient(rgba(255,255,255,0.85), rgba(255,255,255,0.85)),
+url("https://images.unsplash.com/photo-1582794543139-8ac9cb0f7b11");
+
+background-size:cover;
+background-position:center;
+background-attachment:fixed;
+
+overflow-x:hidden;
+}
+
+h1{
+color:#9b4dca;
+font-size:38px;
+margin-top:40px;
+text-shadow:0px 3px 8px rgba(0,0,0,0.2);
+}
+
+.lirio{
+position:fixed;
+width:60px;
+opacity:0.4;
+animation:flotar 20s linear infinite;
+}
+
+@keyframes flotar{
+0%{
+transform:translateY(100vh);
+}
+
+100%{
+transform:translateY(-100vh);
+}
+}
+
+.subtitulo{
+font-size:20px;
+color:#7a4fa3;
+}
+
+.subtitulo{
+color:#555;
+margin-bottom:40px;
+}
+
+.contenedor{
+display:flex;
+flex-wrap:wrap;
+justify-content:center;
+gap:20px;
+padding:20px;
+}
+
+.sobre{
+position:relative;
+width:160px;
+height:110px;
+cursor:pointer;
+}
+
+.cuerpo{
+position:absolute;
+width:100%;
+height:100%;
+background:#d9a7ff;
+border-radius:10px;
+box-shadow:0 5px 10px rgba(0,0,0,0.2);
+}
+
+.tapa{
+position:absolute;
+top:0;
+width:0;
+height:0;
+border-left:80px solid transparent;
+border-right:80px solid transparent;
+border-bottom:55px solid #c084fc;
+transform-origin:top;
+transition:transform 0.6s;
+z-index:2;
+}
+
+.sobre:hover .tapa{
+transform:rotateX(180deg);
+}
+
+.sobre span{
+position:absolute;
+top:50%;
+left:50%;
+transform:translate(-50%, -50%);
+text-align:center;
+color:white;
+font-weight:bold;
+font-size:16px;
+width:100%;
+z-index:3;
+pointer-events:none;
+}
+
+.carta{
+position:fixed;
+top:50%;
+left:50%;
+transform:translate(-50%,-50%);
+background:white;
+padding:25px;
+border-radius:15px;
+width:90%;
+max-width:400px;
+box-shadow:0 10px 20px rgba(0,0,0,0.3);
+display:none;
+}
+
+.carta{
+position:fixed;
+top:50%;
+left:50%;
+transform:translate(-50%,-50%);
+background:white;
+border-radius:15px;
+width:90%;
+max-width:420px;
+height:70vh;
+box-shadow:0 10px 25px rgba(0,0,0,0.4);
+display:none;
+z-index:999;
+}
+
+.contenidoCarta{
+
+height:100%;
+overflow-y:auto;
+padding:20px;
+}
+
+.contenidoCarta img{
+
+width:100%;
+border-radius:10px;
+margin-bottom:15px;
+
+}
+
+.contenidoCarta p{
+
+font-size:18px;
+color:#444;
+line-height:1.6;
+margin-bottom:25px;
+
+}
+
+.cerrarBtn{
+
+width:100%;
+padding:12px;
+font-size:18px;
+background:#ff6fa5;
+color:white;
+border:none;
+border-radius:10px;
+cursor:pointer;
+
+}
+
+/* PREGUNTA FINAL */
+
+.pregunta{
+margin-top:60px;
+margin-bottom:80px;
+text-align:center;
+width:100%;
+display:flex;
+flex-direction:column;
+align-items:center;
+}
+
+.botones{
+display:flex;
+justify-content:center;
+gap:20px;
+margin-top:15px;
+}
+
+button{
+padding:12px 25px;
+font-size:18px;
+border:none;
+border-radius:10px;
+cursor:pointer;
+margin:10px;
+}
+
+.si{
+background:#ff6fa5;
+color:white;
+}
+
+.no{
+background:#aaa;
+color:white;
+position:relative;
+}
+
+/* CORAZONES */
+
+.corazon{
+position:fixed;
+top:-10px;
+font-size:24px;
+animation:caer 4s linear forwards;
+}
+
+@keyframes caer{
+
+0%{
+transform:translateY(-10px);
+}
+
+100%{
+transform:translateY(100vh);
+}
+
+}
